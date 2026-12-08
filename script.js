@@ -131,6 +131,7 @@ function openModalReal(element) {
 function closeModalReal() {
   document.getElementById("myModal").style.display = "none";
   document.getElementById("myModal2").style.display = "none";
+    document.getElementById("myModal3").style.display = "none";
 }
 
 function putOn(x) {
