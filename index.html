@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>ESCAPE ROOM 3</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class></div>
+    <div class="diamodal" id="chat">
+      <div class="box2">
+        <h2>GORDON RAMSAY</h2>
+        <h1 class="center-content" id="changing">
+          It looks like these ingredients are prepared quite well. . .
+        </h1>
+        <img
+          class="clickable2 smaller"
+          src="images/goback.jpeg"
+          onclick="dialougedown()"
+          id="bacc"
+        />
+        <img
+          class="clickable2 smaller"
+          src="images/advance.jpeg"
+          onclick="dialougeup()"
+          id="unbacc"
+        />
+      </div>
+    </div>
+    <div class="box" id="b1" onclick="openModalReal(this)"></div>
+    <div class="text" id="texts">Open Cabinet</div>
+    <div class="modal" id="myModal">
+      <span class="close" onclick="closeModalReal(this)">&times;</span>
+      <div class="modal-body center-content">
+        <div class="box2 center-content" draggable="false">
+          <img src="images/mitt1.jpg" draggable="false" />
+          <img src="images/sauce.jpg" draggable="false" />
+          <img src="images/cow.jpg" draggable="false" />
+          <img src="images/yellowknife.jpg" draggable="false" />
+          <img src="images/forkred.jpg" draggable="false" />
+          <img src="images/greenegg.jpg" draggable="false" />
+          <img src="images/mitt2.jpg" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <div class="box3" id="b2" onclick="openModalReal(this)"></div>
+    <div class="text" id="texts2">Assemble Burger</div>
+    <div class="modal2 center-content" id="myModal2">
+      <span class="close" onclick="closeModalReal(this)">&times;</span>
+      <div class="modal-body center-content">
+        <div class="box2 row center-content">
+          <img
+            class="clickable2"
+            src="images/kraft-removebg-preview.png"
+            onclick="putOn(this)"
+            id="cheese"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/tomahtoes-removebg-preview.png"
+            onclick="putOn(this)"
+            id="tomato"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/meaty.png"
+            onclick="putOn(this)"
+            id="meat"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/topbun-removebg-preview.png"
+            onclick="putOn(this)"
+            id="bun2"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/ketchup.png"
+            onclick="putOn(this)"
+            id="catsup"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/bottombun-removebg-preview.png"
+            onclick="putOn(this)"
+            id="bun1"
+            draggable="false"
+          />
+          <img
+            class="clickable2"
+            src="images/letusse-removebg-preview.png"
+            onclick="putOn(this)"
+            id="lettuce"
+            draggable="false"
+          />
+        </div>
+        <div class="row2 center-content">
+          <img src="images/plate-removebg-preview.png" />
+          <img src="" id="1" position="absolute" draggable="false" />
+          <img src="" id="2" position="absolute" draggable="false" />
+          <img src="" id="3" position="absolute" draggable="false" />
+          <img src="" id="4" position="absolute" draggable="false" />
+          <img src="" id="5" position="absolute" draggable="false" />
+          <img src="" id="6" position="absolute" draggable="false" />
+          <img src="" id="7" position="absolute" draggable="false" />
+          <img src="" id="realburg" position="absolute" />
+        </div>
+      </div>
+    </div>
+    <div class="box" id="b3" onclick="openModalReal(this)"></div>
+    <div class="text" id="texts3">Open Cabinet</div>
+    <div class="modal" id="myModal3">
+      <span class="close" onclick="closeModalReal(this)">&times;</span>
+      <div class="modal-body center-content">
+        <div class="box2 center-content" draggable="false"></div>
+      </div>
+    </div>
+    <audio src="audio/click.wav" type="audio/mp3" id="clicc"></audio>
+    <audio src="audio/badburger.mp3" type="audio/mp3" id="fort"></audio>
+  </body>
+  <script src="script.js"></script>
+</html>
