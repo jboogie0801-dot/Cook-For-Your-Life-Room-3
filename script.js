@@ -1,0 +1,204 @@
+var burgzImages = {
+  bun1: "images/buns.png",
+  catsup: "images/toemater.png",
+  lettuce: "images/letters.png",
+  tomato: "images/toemater.png",
+  meat: "images/meat.png",
+  cheese: "images/cheese.png",
+  bun2: "images/topbuns.png",
+};
+var dialouges = [
+  "It looks like these ingredients are prepared quite well. . .",
+  "But even donkeys can follow orders sometimes.",
+  "Now, I have high expectations for this DELUXE JORDAN BURGER.",
+  "Even if said burger comes from a bloody idiot.",
+  "It shall be tailored to my highly specific order, and I will expect nothing less.",
+  ". . .",
+  "WHAT ARE YOU WAITING FOR, A MEDAL?!",
+  "GET TO MAKING MY FORKING BURGER!",
+  "(Idiot sandwich...)",
+];
+
+var i = 0;
+var j = 65;
+var k = 0;
+var burglist = [];
+var correctlist = [
+  "bun1",
+  "catsup",
+  "meat",
+  "cheese",
+  "tomato",
+  "lettuce",
+  "bun2",
+];
+
+function mouse1(event) {
+  let mouseX = event.clientX;
+  let mouseY = event.clientY;
+  if (document.getElementById("b1").style.display == "flex") {
+    document.getElementById("texts").style.display = "flex";
+    document.getElementById("texts").style.left = mouseX - 56 + "px";
+    document.getElementById("texts").style.top = mouseY - 20 + "px";
+  }
+}
+function hmouse1() {
+  document.getElementById("texts").style.display = "none";
+  document.getElementById("texts2").style.display = "none";
+  document.getElementById("texts3").style.display = "none";
+}
+
+function mouse2(event2) {
+  let mouseX = event2.clientX;
+  let mouseY = event2.clientY;
+  if (document.getElementById("b2").style.display == "flex") {
+    document.getElementById("texts2").style.display = "flex";
+    document.getElementById("texts2").style.top = mouseY - 20 + "px";
+    document.getElementById("texts2").style.left = mouseX - 75 + "px";
+  }
+}
+
+function mouse3(event3) {
+  let mouseX = event3.clientX;
+  let mouseY = event3.clientY;
+  if (document.getElementById("b3").style.display == "flex") {
+    document.getElementById("texts3").style.display = "flex";
+    document.getElementById("texts3").style.top = mouseY - 20 + "px";
+    document.getElementById("texts3").style.left = mouseX - 75 + "px";
+  }
+}
+
+function click() {
+  document.getElementById("clicc").play();
+}
+
+document.getElementById("b1").addEventListener("mousemove", mouse1);
+document.getElementById("b1").addEventListener("mouseleave", hmouse1);
+
+document.getElementById("b2").addEventListener("mousemove", mouse2);
+document.getElementById("b2").addEventListener("mouseleave", hmouse1);
+
+document.getElementById("b3").addEventListener("mousemove", mouse3);
+document.getElementById("b3").addEventListener("mouseleave", hmouse1);
+
+document.getElementById("b1").addEventListener("click", click);
+document.getElementById("b2").addEventListener("click", click);
+document.getElementById("b3").addEventListener("click", click);
+document.getElementById("bacc").addEventListener("click", click);
+document.getElementById("unbacc").addEventListener("click", click);
+function offdialouge() {
+  document.getElementById("b1").style.display = "flex";
+  document.getElementById("b2").style.display = "flex";
+  document.getElementById("b3").style.display = "flex";
+  document.getElementById("b1").style.opacity = 0.3;
+  document.getElementById("b2").style.opacity = 0.3;
+  document.getElementById("b3").style.opacity = 0.3;
+  document.getElementById("chat").style.display = "none";
+}
+function dialougeup() {
+  if (k > 7) {
+    offdialouge();
+  }
+  console.log(k);
+  k++;
+  document.getElementById("changing").innerHTML = dialouges[k];
+  console.log(k);
+}
+function dialougedown() {
+  k--;
+  console.log(k);
+  document.getElementById("changing").innerHTML = dialouges[k];
+  if (k < 0) {
+    k = 0;
+    document.getElementById("changing").innerHTML = dialouges[k];
+    console.log(k);
+  }
+}
+
+function openModalReal(element) {
+  if (element.id == "b1") {
+    document.getElementById("myModal").classList.add("center-content");
+    document.getElementById("myModal").style.display = "flex";
+  } else if (element.id == "b2") {
+    document.getElementById("myModal2").classList.add("center-content");
+    document.getElementById("myModal2").style.display = "flex";
+  } else {
+    document.getElementById("myModal3").classList.add("center-content");
+    document.getElementById("myModal3").style.display = "flex";
+  }
+}
+
+function closeModalReal() {
+  document.getElementById("myModal").style.display = "none";
+  document.getElementById("myModal2").style.display = "none";
+}
+
+function putOn(x) {
+  document.getElementById(x.id).classList.remove("clickable2");
+  document.getElementById(x.id).classList.add("clicked");
+  burglist.push(x.id);
+  document.getElementById(burglist[i]).onclick = null;
+  console.log(burglist);
+  buildBurg(i);
+  i = i + 1;
+  j = j - 2;
+  console.log(i);
+  if (i == 7) {
+    console.log("checkburger!");
+    checkBurg();
+  }
+}
+
+function buildBurg(i) {
+  document.getElementById(i + 1).style.position = "absolute";
+  document.getElementById(i + 1).style.top = j + "%";
+  document.getElementById(i + 1).zIndex = i + 3;
+  document.getElementById(i + 1).src = burgzImages[burglist[i]];
+}
+function checkBurg() {
+  for (var x = 0; x < 7; x++) {
+    console.log("burglist[x] = " + burglist[x]);
+    console.log("correctlist[x] = " + correctlist[x]);
+    if (burglist[x] == correctlist[x]) {
+      console.log("correct!");
+      if (x == 6) {
+        for (var x = 1; x < 8; x++) {
+          document.getElementById(x).src = "";
+        }
+        document.getElementById("realburg").src = "images/real.png";
+        document.getElementById("realburg").style.position = "absolute";
+        document.getElementById("realburg").style.top = 45 + "%";
+        setTimeout(function () {
+          window.location.href = "https://sqhxcf.csb.app/";
+        }, 5000);
+      } else if (burglist[x] == correctlist[x] && x < 7) {
+        continue;
+      }
+    } else {
+      break;
+    }
+  }
+  if (burglist[x] != correctlist[x]) {
+    for (let x = 1; x < 8; x++) {
+      document.getElementById(x).src = "";
+    }
+    document.getElementById("realburg").src = "images/nastypatty.png";
+    document.getElementById("realburg").style.position = "absolute";
+    document.getElementById("realburg").style.top = 45 + "%";
+    document.getElementById("realburg").zIndex = i + 3;
+    document.getElementById("fort").play();
+    setTimeout(function resetAll() {
+      for (var x = 0; x < 7; x++) {
+        document.getElementById(burglist[x]).classList.remove("clicked");
+        document.getElementById(burglist[x]).classList.add("clickable2");
+        document.getElementById(burglist[x]).onclick = function () {
+          putOn(this);
+        };
+      }
+      burglist.splice(0, 7);
+      i = 0;
+      j = 65;
+      document.getElementById("realburg").src = "";
+    }, 2000);
+  }
+}
