@@ -25,11 +25,11 @@ var k = 0;
 var burglist = [];
 var correctlist = [
   "bun1",
-  "catsup",
-  "meat",
-  "cheese",
-  "tomato",
   "lettuce",
+  "tomato",
+  "cheese",
+  "meat",
+  "catsup",
   "bun2",
 ];
 
