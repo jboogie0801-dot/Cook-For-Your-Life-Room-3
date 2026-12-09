@@ -90,6 +90,7 @@ function offdialouge() {
   document.getElementById("b1").style.display = "flex";
   document.getElementById("b2").style.display = "flex";
   document.getElementById("b3").style.display = "flex";
+  document.getElementById("b3").style.marginLeft = 3 + "%";
   document.getElementById("b1").style.opacity = 0.3;
   document.getElementById("b2").style.opacity = 0.3;
   document.getElementById("b3").style.opacity = 0.3;
@@ -170,7 +171,7 @@ function checkBurg() {
         }
         document.getElementById("realburg").src = "images/real.png";
         document.getElementById("realburg").style.position = "absolute";
-        document.getElementById("realburg").style.top = 40 + "%";
+        document.getElementById("realburg").style.top = 39 + "%";
         document.getElementById("good").play();
         setTimeout(function () {
           window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
