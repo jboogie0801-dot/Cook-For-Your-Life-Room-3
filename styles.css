@@ -150,10 +150,7 @@ body {
   max-height: 50%;
   max-width: 35%;
 }
-img {
-  max-height: 100%;
-  max-width: 35%;
-}
+
 .bigger {
   max-height: 150%;
   max-width: 135%;
