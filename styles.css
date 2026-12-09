@@ -79,7 +79,7 @@ body {
   display: block;
   height: 70%;
   width: 80%;
-  background-color: #32ff5e;
+   background-image: url("images/metaltop.jpg");  
   justify-self: center;
 }
 .clicked {
