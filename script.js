@@ -32,7 +32,9 @@ var correctlist = [
   "catsup",
   "bun2",
 ];
-
+function must(){
+  document.getElementById("no").play();
+}
 function mouse1(event) {
   let mouseX = event.clientX;
   let mouseY = event.clientY;
