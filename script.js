@@ -191,7 +191,7 @@ function checkBurg() {
     }
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
-    document.getElementById("realburg").style.top = 45 + "%";
+    document.getElementById("realburg").style.top = 39 + "%";
     document.getElementById("realburg").zIndex = i + 3;
     document.getElementById("fort").play();
     setTimeout(function resetAll() {
