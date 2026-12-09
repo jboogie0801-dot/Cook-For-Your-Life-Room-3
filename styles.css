@@ -8,7 +8,10 @@ body {
   background-size: cover;
   overflow: hidden;
 }
-
+.clickable:hover{
+  transform: scale(0.95);
+  cursor: pointer;
+}
 .box {
   display: none;
   height: 20%;
