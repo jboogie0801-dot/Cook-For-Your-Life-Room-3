@@ -171,8 +171,9 @@ function checkBurg() {
         document.getElementById("realburg").src = "images/real.png";
         document.getElementById("realburg").style.position = "absolute";
         document.getElementById("realburg").style.top = 45 + "%";
+        document.getElementById("good").play();
         setTimeout(function () {
-          window.location.href = "https://sqhxcf.csb.app/";
+          window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
         }, 5000);
       } else if (burglist[x] == correctlist[x] && x < 7) {
         continue;
