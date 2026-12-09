@@ -152,8 +152,8 @@ img {
   cursor: pointer;
 }
 .small {
-  max-height: 20%;
-  max-width: 20%;
+  max-height: 5%;
+  max-width: 5%;
 }
 
 .bigger {
