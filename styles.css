@@ -154,6 +154,10 @@ img {
   max-height: 100%;
   max-width: 35%;
 }
+.bigger {
+  max-height: 150%;
+  max-width: 135%;
+}
 .close {
   color: #aaaaaa;
   position: fixed;
