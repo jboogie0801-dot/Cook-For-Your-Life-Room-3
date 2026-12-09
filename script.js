@@ -129,12 +129,14 @@ function openModalReal(element) {
 }
 
 function closeModalReal() {
+    document.getElementById("clicc").play();
   document.getElementById("myModal").style.display = "none";
   document.getElementById("myModal2").style.display = "none";
     document.getElementById("myModal3").style.display = "none";
 }
 
 function putOn(x) {
+    document.getElementById("clicc").play();
   document.getElementById(x.id).classList.remove("clickable2");
   document.getElementById(x.id).classList.add("clicked");
   burglist.push(x.id);
