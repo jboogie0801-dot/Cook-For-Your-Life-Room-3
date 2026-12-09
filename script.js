@@ -81,9 +81,6 @@ document.getElementById("b2").addEventListener("mouseleave", hmouse1);
 document.getElementById("b3").addEventListener("mousemove", mouse3);
 document.getElementById("b3").addEventListener("mouseleave", hmouse1);
 
-document.getElementById("b1").addEventListener("click", click);
-document.getElementById("b2").addEventListener("click", click);
-document.getElementById("b3").addEventListener("click", click);
 document.getElementById("bacc").addEventListener("click", click);
 document.getElementById("unbacc").addEventListener("click", click);
 function offdialouge() {
@@ -117,6 +114,7 @@ function dialougedown() {
 }
 
 function openModalReal(element) {
+  document.getElementById("open").play();
   if (element.id == "b1") {
     document.getElementById("myModal").classList.add("center-content");
     document.getElementById("myModal").style.display = "flex";
@@ -130,7 +128,7 @@ function openModalReal(element) {
 }
 
 function closeModalReal() {
-    document.getElementById("clicc").play();
+    document.getElementById("close").play();
   document.getElementById("myModal").style.display = "none";
   document.getElementById("myModal2").style.display = "none";
     document.getElementById("myModal3").style.display = "none";
