@@ -27,7 +27,6 @@ body {
 .box2 {
   height: 100%;
   width: 100%;
-  gap: 3px;
 }
 
 .box3 {
@@ -152,7 +151,7 @@ img {
   cursor: pointer;
 }
 .small {
-  max-height: 30%;
+  max-height: 24%;
   max-width: 20%;
 }
 
