@@ -111,8 +111,9 @@ body {
   padding-left: 10px;
 }
 
-img{
-  max-height: 50%;
+
+img {
+  max-height: 100%;
   max-width: 35%;
 }
 .diamodal {
