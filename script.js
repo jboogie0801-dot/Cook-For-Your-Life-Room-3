@@ -170,7 +170,7 @@ function checkBurg() {
         }
         document.getElementById("realburg").src = "images/real.png";
         document.getElementById("realburg").style.position = "absolute";
-        document.getElementById("realburg").style.top = 45 + "%";
+        document.getElementById("realburg").style.top = 40 + "%";
         document.getElementById("good").play();
         setTimeout(function () {
           window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
