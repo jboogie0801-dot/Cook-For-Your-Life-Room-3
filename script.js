@@ -1,3 +1,5 @@
+document.getElementById("BGM").volume = 0.3
+
 var burgzImages = {
   bun1: "images/buns.png",
   catsup: "images/toemater.png",
