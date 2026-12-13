@@ -34,12 +34,12 @@ var correctlist = [
   "catsup",
   "bun2",
 ];
+document.getElementById("no").addEventListener("ended", () => {
+  document.getElementById("BGM").volume = 0.5;
+  });
 function must(){
   document.getElementById("BGM").volume = 0.05;
   document.getElementById("no").play();
-  document.getElementById("no").addEventListener("ended", () => {
-  document.getElementById("BGM").volume = 0.5;
-  });
 }
 function mouse1(event) {
   let mouseX = event.clientX;
