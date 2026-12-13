@@ -204,6 +204,7 @@ function checkBurg() {
     document.getElementById("realburg").style.position = "absolute";
     document.getElementById("realburg").style.top = 39 + "%";
     document.getElementById("realburg").zIndex = i + 3;
+    document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     setTimeout(function resetAll() {
       for (var x = 0; x < 7; x++) {
