@@ -1,7 +1,4 @@
-setTimeout(function() {
-    document.getElementById("BGM").volume = 0.3;
-    document.getElementById("BGM").play();
-}, 3000);
+
 var burgzImages = {
   bun1: "images/buns.png",
   catsup: "images/toemater.png",
@@ -26,6 +23,7 @@ var dialouges = [
 var i = 0;
 var j = 65;
 var k = 0;
+let musicPlay = false;
 var burglist = [];
 var correctlist = [
   "bun1",
@@ -76,6 +74,11 @@ function mouse3(event3) {
 
 function click() {
   document.getElementById("clicc").play();
+    if(musicPlay == false){
+    document.getElementById("BGM").volume = 0.3;
+    document.getElementById("BGM").play();
+    musicPlay = true;
+}
 }
 
 document.getElementById("b1").addEventListener("mousemove", mouse1);
