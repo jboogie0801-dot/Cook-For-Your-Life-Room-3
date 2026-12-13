@@ -1,6 +1,5 @@
-document.getElementById("BGM").play();
 document.getElementById("BGM").volume = 0.3
-
+document.getElementById("BGM").play();
 var burgzImages = {
   bun1: "images/buns.png",
   catsup: "images/toemater.png",
