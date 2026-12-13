@@ -38,7 +38,7 @@ function must(){
   document.getElementById("no").play();
   document.getElementById("BGM").volume = 0.05;
   document.getElementById("no").addEventListener("ended", () => {
-  document.getElementById("menu").volume = 0.5;
+  document.getElementById("BGM").volume = 0.5;
   })
 }
 }
