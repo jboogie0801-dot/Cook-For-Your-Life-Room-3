@@ -1,3 +1,4 @@
+document.getElementById("BGM").play();
 document.getElementById("BGM").volume = 0.3
 
 var burgzImages = {
