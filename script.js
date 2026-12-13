@@ -35,8 +35,8 @@ var correctlist = [
   "bun2",
 ];
 function must(){
-  document.getElementById("no").play();
   document.getElementById("BGM").volume = 0.05;
+  document.getElementById("no").play();
   document.getElementById("no").addEventListener("ended", () => {
   document.getElementById("BGM").volume = 0.5;
   });
