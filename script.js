@@ -1,5 +1,7 @@
-document.getElementById("BGM").volume = 0.3
-document.getElementById("BGM").play();
+setTimeout(function() {
+    document.getElementById("BGM").volume = 0.3;
+    document.getElementById("BGM").play();
+}, 3000);
 var burgzImages = {
   bun1: "images/buns.png",
   catsup: "images/toemater.png",
