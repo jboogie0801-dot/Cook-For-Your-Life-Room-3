@@ -75,7 +75,7 @@ function mouse3(event3) {
 function click() {
   document.getElementById("clicc").play();
     if(musicPlay == false){
-    document.getElementById("BGM").volume = 0.3;
+    document.getElementById("BGM").volume = 0.5;
     document.getElementById("BGM").play();
     musicPlay = true;
 }
