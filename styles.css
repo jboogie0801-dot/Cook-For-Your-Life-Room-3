@@ -199,6 +199,7 @@ h2 {
 .abs{
 position: absolute;
 z-index: 5;
-top: 50%;
+top: 40%;
+font-size: 1.2rem;
 color: #ffffff;
 }
