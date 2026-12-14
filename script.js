@@ -19,7 +19,11 @@ var dialouges = [
   "GET TO MAKING MY FORKING BURGER!",
   "(Idiot sandwich...)",
 ];
-
+var otherdialouges = [
+  "Wrong...",
+  "Hmmm...",
+  "Maybe I've been looking at this the wrong way...",
+];
 var i = 0;
 var j = 65;
 var k = 0;
@@ -32,6 +36,15 @@ var correctlist = [
   "cheese",
   "meat",
   "catsup",
+  "bun2",
+];
+var oldcorrectlist = [
+  "bun1",
+  "catsup",
+  "meat",
+  "cheese",
+  "tomato",
+  "lettuce",
   "bun2",
 ];
 document.getElementById("no").addEventListener("ended", () => {
@@ -197,6 +210,26 @@ function checkBurg() {
     }
   }
   if (burglist[x] != correctlist[x]) {
+    for (var x = 0; x < 7; x++) {
+    if (burglist[x] == oldcorrectlist[x]) {
+      console.log("correct!");
+      if (x == 6) {
+        for (var x = 1; x < 8; x++) {
+          document.getElementById(x).src = "";
+        }
+    document.getElementById("realburg").src = "images/nastypatty.png";
+    document.getElementById("realburg").style.position = "absolute";
+    document.getElementById("realburg").style.top = 39 + "%";
+    document.getElementById("realburg").zIndex = i + 3;
+    document.getElementById("fort").volume = 0.4;
+    document.getElementById("fort").play();
+    }
+      } 
+    else if (burglist[x] == oldcorrectlist[x] && x < 7) {
+        continue;
+      }
+    }
+    else if (burglist[x] != oldcorrectlist[x]) {
     for (let x = 1; x < 8; x++) {
       document.getElementById(x).src = "";
     }
