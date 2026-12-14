@@ -54,6 +54,9 @@ var oldcorrectlist = [
 document.getElementById("no").addEventListener("ended", () => {
   document.getElementById("BGM").volume = 0.5;
   });
+function textOver(z){
+
+}
 function must(){
   document.getElementById("BGM").volume = 0.05;
   document.getElementById("no").play();
