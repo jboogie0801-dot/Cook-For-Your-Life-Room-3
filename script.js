@@ -18,6 +18,10 @@ var dialouges = [
   "WHAT ARE YOU WAITING FOR, A MEDAL?!",
   "GET TO MAKING MY FORKING BURGER!",
   "(Idiot sandwich...)",
+  "Gordon walks away.",
+  "God, I hate that guy.",
+  "Didn't even tell me how he likes his burger...",
+  "Maybe something in here could help me?"
 ];
 var otherdialouges = [
   "Wrong...",
