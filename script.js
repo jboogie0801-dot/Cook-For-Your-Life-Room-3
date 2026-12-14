@@ -208,12 +208,13 @@ document.getElementById("chat").style.display = "flex";
           putOn(this);
         }
       }
-      resetAll()
+      
       burglist.splice(0, 7);
       i = 0;
       j = 65;
       document.getElementById("realburg").src = "";
     }
+    resetAll();
     offdialouge();
   }
   }
@@ -273,8 +274,8 @@ for (var x = 0; x < 7; x++) {
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     k = 0;
-          document.getElementById("unbacc").setAttribute("onclick", "dialougeup()");
-    document.getElementById("bacc").setAttribute("onclick", "dialougedown()");
+          document.getElementById("unbacc").setAttribute("onclick", "otherdialouges()");
+    document.getElementById("bacc").setAttribute("onclick", "otherdialougesdown()");
     otherdialouges();
   }
   else{
