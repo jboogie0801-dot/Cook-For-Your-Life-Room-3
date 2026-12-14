@@ -273,6 +273,8 @@ for (var x = 0; x < 7; x++) {
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     k = 0;
+          document.getElementById("unbacc").setAttribute("onclick", "dialougeup()");
+    document.getElementById("bacc").setAttribute("onclick", "dialougedown()");
     otherdialouges();
   }
   else{
