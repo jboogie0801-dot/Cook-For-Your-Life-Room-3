@@ -72,32 +72,32 @@ document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
 if (z.id == "sp") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "26%";
+document.getElementById(z.id + "2").style.left = "27%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "mt") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "34%";
+document.getElementById(z.id + "2").style.left = "36%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "yk") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "42%";
+document.getElementById(z.id + "2").style.left = "52%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
     if (z.id == "fr") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "52%";
+document.getElementById(z.id + "2").style.left = "59%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "ge") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "60%";
+document.getElementById(z.id + "2").style.left = "65%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
     if (z.id == "m2") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "68%";
+document.getElementById(z.id + "2").style.left = "74%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
 }
