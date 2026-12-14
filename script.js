@@ -263,7 +263,7 @@ for (var x = 0; x < 7; x++) {
           window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
         }, 5000);
   }
-    if (matchesOld == true){
+   else if (matchesOld == true){
           for (var x = 1; x < 8; x++) {
     document.getElementById(x).src = "";
     }
