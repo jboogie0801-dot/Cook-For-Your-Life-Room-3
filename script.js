@@ -17,8 +17,8 @@ var dialouges = [
   ". . .",
   "WHAT ARE YOU WAITING FOR, A MEDAL?!",
   "GET TO MAKING MY FORKING BURGER!",
-  "<i>(Idiot sandwich...)</i>",
-  "<i>Gordon walks away.</i>",
+  "(Idiot sandwich...)",
+  "<i>You watch as Gordon walks away.</i>",
   "<i>God, I hate that guy.</i>",
   "<i>Didn't even tell me how he likes his burger...</i>",
   "<i>Maybe something in here could help me?</i>"
@@ -82,17 +82,17 @@ document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "yk") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "52%";
+document.getElementById(z.id + "2").style.left = "51%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
     if (z.id == "fr") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "59%";
+document.getElementById(z.id + "2").style.left = "60%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "ge") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "65%";
+document.getElementById(z.id + "2").style.left = "67%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
     if (z.id == "m2") {
@@ -175,7 +175,10 @@ function offdialouge() {
   document.getElementById("chat").style.display = "none";
 }
 function dialougeup() {
-  if (k > 13) {
+  if(k == 9){
+  document.getElementById("namechange").innerHTML = "YOU";
+  }
+  if (k > 12) {
     document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
     document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
