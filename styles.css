@@ -196,3 +196,9 @@ h2 {
   align-self: flex-start;
   text-decoration: bold;
 }
+.abs{
+position: absolute;
+z-index: 5;
+top: 50%
+color: #ffffff;
+}
