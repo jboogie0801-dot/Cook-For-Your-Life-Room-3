@@ -126,7 +126,8 @@ function offdialouge() {
 }
 function dialougeup() {
   if (k > 7) {
-    document.getElementById("chat").removeAttribute("onclick", "dialougeup()");
+    document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
+    document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
   }
   console.log(k);
@@ -191,15 +192,40 @@ function buildBurg(i) {
   document.getElementById(i + 1).src = burgzImages[burglist[i]];
 }
   function otherdialouges(){
+    console.log(k);
   if (k > 3) {
-    document.getElementById("chat").removeAttribute("onclick", "otherdialouges()");
+    document.getElementById("unbacc").removeAttribute("onclick", "otherdialouges()");
+    document.getElementById("unbacc").removeAttribute("onclick", "otherdialougesdown()");
+    function resetAll() {
+      for (var x = 0; x < 7; x++) {
+        document.getElementById(burglist[x]).classList.remove("clicked");
+        document.getElementById(burglist[x]).classList.add("clickable2");
+        document.getElementById(burglist[x]).onclick = function () {
+          putOn(this);
+        }
+      }
+      resetAll()
+      burglist.splice(0, 7);
+      i = 0;
+      j = 65;
+      document.getElementById("realburg").src = "";
+    }
     offdialouge();
   }
+  k++;
+  }
+    function otherdialougesdown(){
+      console.log(k);
 document.getElementById("namechange").innerHTML = "YOU";
 document.getElementById("changing").innerHTML = otherdialouge[k];
 document.getElementById("chat").style.display = "flex";
-k++;
+k--;
+if (k < 0) {
+    k = 0;
+    document.getElementById("changing").innerHTML = otherdialouge[k];
+    console.log(k);
 }
+    }
 function checkBurg() {
 var matchesCorrect = false;
 var matchesOld = false;
