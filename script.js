@@ -17,11 +17,11 @@ var dialouges = [
   ". . .",
   "WHAT ARE YOU WAITING FOR, A MEDAL?!",
   "GET TO MAKING MY FORKING BURGER!",
-  "(Idiot sandwich...)",
-  "Gordon walks away.",
-  "God, I hate that guy.",
-  "Didn't even tell me how he likes his burger...",
-  "Maybe something in here could help me?"
+  "</i>(Idiot sandwich...)</i>",
+  "<i>Gordon walks away.</i>",
+  "</i>God, I hate that guy.</i>",
+  "</i>Didn't even tell me how he likes his burger...</i>",
+  "</i>Maybe something in here could help me?</i>"
 ];
 var IdMatch = {
   m12: "<i>A brown oven mitt.</i>",
@@ -32,6 +32,7 @@ var IdMatch = {
   ge2: "<i>A green egg timer.</i>",
   m22: "<i>A brown oven mitt.</i>",
 };
+
 var otherdialouge = [
   "Wrong...",
   "Hmmm...",
@@ -64,10 +65,16 @@ document.getElementById("no").addEventListener("ended", () => {
   document.getElementById("BGM").volume = 0.5;
   });
 function textOver(z){
+    if (z.id == "m1") {
 document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "10%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+if (z.id == "sp") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "15%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
-document.getElementById(z.id + "2").color = "#FFFFFF";
+}
 }
 function textGone(z){
 document.getElementById(z.id + "2").style.display = "none";
