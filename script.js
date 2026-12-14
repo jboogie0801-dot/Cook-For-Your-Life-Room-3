@@ -209,10 +209,10 @@ function checkBurg() {
       break;
     }
   }
-  if (burglist[x] != correctlist[x]) {
+  else if (burglist[x] != correctlist[x]) {
     for (var x = 0; x < 7; x++) {
     if (burglist[x] == oldcorrectlist[x]) {
-      console.log("correct!");
+      console.log("old correct!");
       if (x == 6) {
         for (var x = 1; x < 8; x++) {
           document.getElementById(x).src = "";
@@ -224,12 +224,13 @@ function checkBurg() {
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     }
-      } 
-    else if (burglist[x] == oldcorrectlist[x] && x < 7) {
-        continue;
       }
+      else {
+      break;
+    }   
+    } 
     }
-    else if (burglist[x] != oldcorrectlist[x]) {
+    else {
     for (let x = 1; x < 8; x++) {
       document.getElementById(x).src = "";
     }
