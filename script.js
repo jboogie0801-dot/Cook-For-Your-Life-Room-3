@@ -209,14 +209,12 @@ function checkBurg() {
       } else if (burglist[x] == correctlist[x] && x < 7) {
         continue;
       }
-    } else {
-      break;
     }
-  }
-  else if (burglist[x] != correctlist[x]) {
+      else if (burglist[x] != correctlist[x]) {
     for (var x = 0; x < 7; x++) {
     if (burglist[x] == oldcorrectlist[x]) {
       console.log("old correct!");
+    }
       if (x == 6) {
         for (var x = 1; x < 8; x++) {
           document.getElementById(x).src = "";
@@ -227,17 +225,13 @@ function checkBurg() {
     document.getElementById("realburg").zIndex = i + 3;
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
-    }
+        } else if (burglist[x] == oldcorrectlist[x] && x < 7) {
+        continue;
       }
-      else {
-      break;
-    }   
-    } 
-    }
     else {
-    for (let x = 1; x < 8; x++) {
-      document.getElementById(x).src = "";
-    }
+      for (var x = 1; x < 8; x++) {
+document.getElementById(x).src = "";
+}
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
     document.getElementById("realburg").style.top = 39 + "%";
@@ -257,5 +251,9 @@ function checkBurg() {
       j = 65;
       document.getElementById("realburg").src = "";
     }, 2000);
+      break;
+      }
+     }
+   }
   }
 }
