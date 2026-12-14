@@ -67,12 +67,42 @@ document.getElementById("no").addEventListener("ended", () => {
 function textOver(z){
     if (z.id == "m1") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "10%";
+document.getElementById(z.id + "2").style.left = "18%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
 if (z.id == "sp") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "15%";
+document.getElementById(z.id + "2").style.left = "29%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+  if (z.id == "mt") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "40%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+if (z.id == "mt") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "51%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+  if (z.id == "yk") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "62%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+    if (z.id == "rf") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "73%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+  if (z.id == "ge") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "84%";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
+}
+    if (z.id == "m2") {
+document.getElementById(z.id + "2").style.display = "block";
+document.getElementById(z.id + "2").style.left = "95%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
 }
