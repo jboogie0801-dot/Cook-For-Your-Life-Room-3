@@ -248,7 +248,7 @@ for (var x = 0; x < 7; x++) {
   else{ break; }
   if (matchesCorrect == true){
         for (var x = 1; x < 8; x++) {
-    document.getElementById(x.id).src = ""
+    document.getElementById(x.id).src = "";
     }
   document.getElementById("realburg").src = "images/real.png";
         document.getElementById("realburg").style.position = "absolute";
@@ -261,7 +261,7 @@ for (var x = 0; x < 7; x++) {
 }
     if (matchesOld == true){
           for (var x = 1; x < 8; x++) {
-    document.getElementById(x.id).src = ""
+    document.getElementById(x.id).src = "";
     }
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
@@ -274,7 +274,7 @@ for (var x = 0; x < 7; x++) {
   }
   else{
     for (var x = 1; x < 8; x++) {
-    document.getElementById(x.id).src = ""
+    document.getElementById(x.id).src = "";
     }
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
