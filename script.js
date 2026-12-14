@@ -196,6 +196,7 @@ function buildBurg(i) {
 document.getElementById("namechange").innerHTML = "YOU";
 document.getElementById("changing").innerHTML = otherdialouge[k];
 document.getElementById("chat").style.display = "flex";
+    k++;
   if (k > 3) {
     document.getElementById("unbacc").removeAttribute("onclick", "otherdialouges()");
     document.getElementById("unbacc").removeAttribute("onclick", "otherdialougesdown()");
@@ -215,7 +216,6 @@ document.getElementById("chat").style.display = "flex";
     }
     offdialouge();
   }
-  k++;
   }
     function otherdialougesdown(){
       console.log(k);
