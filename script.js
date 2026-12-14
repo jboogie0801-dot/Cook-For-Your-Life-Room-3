@@ -175,10 +175,10 @@ function offdialouge() {
   document.getElementById("chat").style.display = "none";
 }
 function dialougeup() {
-  if(k == 9){
+  if(k == 8){
   document.getElementById("namechange").innerHTML = "YOU";
   }
-  if (k > 12) {
+  if (k > 11) {
     document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
     document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
