@@ -67,7 +67,7 @@ function textOver(z){
 document.getElementById(z.id + "2").style.display = "block";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
-document.getElementById(z.id + "2").color = #FFFFFF;
+document.getElementById(z.id + "2").color = "#FFFFFF";
 }
 function must(){
   document.getElementById("BGM").volume = 0.05;
