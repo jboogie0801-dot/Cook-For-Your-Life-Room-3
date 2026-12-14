@@ -221,7 +221,7 @@ document.getElementById("chat").style.display = "flex";
     function otherdialougesdown(){
       console.log(k);
 document.getElementById("namechange").innerHTML = "YOU";
-document.getElementById("changing").innerHTML = otherdialouge[k];
+document.getElementById("changing").innerHTML = otherdialouge[k-1];
 k--;
 if (k < 0) {
     k = 0;
