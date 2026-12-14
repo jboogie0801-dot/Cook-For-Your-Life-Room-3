@@ -248,9 +248,8 @@ for (var x = 0; x < 7; x++) {
     matchesOld = false;
       break;
       }
-     }
     }
-break;   
+    break;  }  
 }
   if (matchesCorrect == true){
         for (var x = 1; x < 8; x++) {
