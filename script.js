@@ -198,7 +198,7 @@ document.getElementById("changing").innerHTML = otherdialouge[k];
 document.getElementById("chat").style.display = "flex";
     k++;
   if (k > 3) {
-    document.getElementById("unbacc").removeAttribute("onclick", "otherdialouges()");
+    document.getElementById("bacc").removeAttribute("onclick", "otherdialouges()");
     document.getElementById("unbacc").removeAttribute("onclick", "otherdialougesdown()");
     function resetAll() {
       for (var x = 0; x < 7; x++) {
@@ -231,7 +231,7 @@ if (k < 0) {
     }
 function checkBurg() {
 var matchesCorrect = false;
-var matchesOld = false;
+var matchesOld = true;
 for (var x = 0; x < 7; x++) {
   if(burglist[x] == correctlist[x]){
     if(x == 6){
@@ -240,17 +240,18 @@ for (var x = 0; x < 7; x++) {
     }
 }
   else if(burglist[x] != correctlist[x]){
-    for (var x = 0; x < 7; x++) {
-  if(burglist[x] == oldcorrectlist[x]){
-    if(x == 6){
-    matchesOld = true;
+    for (var y = 0; y < 7; y++) {
+  if(burglist[y] == oldcorrectlist[y]){
+    continue;
+  }
+      else if(burglist[y] != oldcorrectlist[y]){
+    matchesOld = false;
       break;
+      }
      }
     }
-   }
-  }
-  else{ break; }
-  }
+break;   
+}
   if (matchesCorrect == true){
         for (var x = 1; x < 8; x++) {
     document.getElementById(x).src = "";
