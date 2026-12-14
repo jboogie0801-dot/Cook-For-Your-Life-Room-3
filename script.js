@@ -192,7 +192,7 @@ function dialougedown() {
   k--;
   console.log(k);
   document.getElementById("changing").innerHTML = dialouges[k];
-  if (k < 8) {
+  if (k < 9) {
     document.getElementById("namechange").innerHTML = "GORDON RAMSAY";
   }
   if (k < 0) {
