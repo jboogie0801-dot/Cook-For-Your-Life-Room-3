@@ -275,7 +275,7 @@ break;
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     k = 0;
-          document.getElementById("unbacc").setAttribute("onclick", "otherdialouges()");
+    document.getElementById("unbacc").setAttribute("onclick", "otherdialouges()");
     document.getElementById("bacc").setAttribute("onclick", "otherdialougesdown()");
     otherdialouges();
   }
