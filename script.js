@@ -175,14 +175,14 @@ function offdialouge() {
   document.getElementById("chat").style.display = "none";
 }
 function dialougeup() {
-  if (k > 12) {
+  if (k > 13) {
     document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
     document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
   }
   console.log(k);
-  k++;
   document.getElementById("changing").innerHTML = dialouges[k];
+  k++;
   console.log(k);
 }
 function dialougedown() {
