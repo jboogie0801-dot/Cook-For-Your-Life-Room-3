@@ -193,6 +193,9 @@ function buildBurg(i) {
 }
   function otherdialouges(){
     console.log(k);
+document.getElementById("namechange").innerHTML = "YOU";
+document.getElementById("changing").innerHTML = otherdialouge[k];
+document.getElementById("chat").style.display = "flex";
   if (k > 3) {
     document.getElementById("unbacc").removeAttribute("onclick", "otherdialouges()");
     document.getElementById("unbacc").removeAttribute("onclick", "otherdialougesdown()");
@@ -218,7 +221,6 @@ function buildBurg(i) {
       console.log(k);
 document.getElementById("namechange").innerHTML = "YOU";
 document.getElementById("changing").innerHTML = otherdialouge[k];
-document.getElementById("chat").style.display = "flex";
 k--;
 if (k < 0) {
     k = 0;
@@ -270,7 +272,7 @@ for (var x = 0; x < 7; x++) {
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
     k = 0;
-  otherdialouges()
+    otherdialouges();
   }
   else{
     for (var x = 1; x < 8; x++) {
