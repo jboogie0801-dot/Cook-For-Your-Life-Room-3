@@ -204,14 +204,14 @@ function checkBurg() {
 var matchesCorrect = false;
 var matchesOld = false;
 for (var x = 0; x < 7; x++) {
-  if(burglist[x] == correctllist[x]){
+  if(burglist[x] == correctlist[x]){
     if(x == 6){
     matchesCorrect = true;
     }
 }
-  else if(burglist[x] != correctllist[x]){
+  else if(burglist[x] != correctlist[x]){
     for (var x = 0; x < 7; x++) {
-  if(burglist[x] == oldcorrectllist[x]){
+  if(burglist[x] == oldcorrectlist[x]){
     if(x == 6){
     matchesOld = true;
      }
