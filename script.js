@@ -175,7 +175,7 @@ function offdialouge() {
   document.getElementById("chat").style.display = "none";
 }
 function dialougeup() {
-  if (k > 13) {
+  if (k > 12) {
     document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
     document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
