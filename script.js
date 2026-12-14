@@ -17,11 +17,11 @@ var dialouges = [
   ". . .",
   "WHAT ARE YOU WAITING FOR, A MEDAL?!",
   "GET TO MAKING MY FORKING BURGER!",
-  "</i>(Idiot sandwich...)</i>",
+  "<i>(Idiot sandwich...)</i>",
   "<i>Gordon walks away.</i>",
-  "</i>God, I hate that guy.</i>",
-  "</i>Didn't even tell me how he likes his burger...</i>",
-  "</i>Maybe something in here could help me?</i>"
+  "<i>God, I hate that guy.</i>",
+  "<i>Didn't even tell me how he likes his burger...</i>",
+  "<i>Maybe something in here could help me?</i>"
 ];
 var IdMatch = {
   m12: "<i>A brown oven mitt.</i>",
@@ -175,7 +175,7 @@ function offdialouge() {
   document.getElementById("chat").style.display = "none";
 }
 function dialougeup() {
-  if (k > 7) {
+  if (k > 13) {
     document.getElementById("unbacc").removeAttribute("onclick", "dialougeup()");
     document.getElementById("bacc").removeAttribute("onclick", "dialougedown()");
     offdialouge();
