@@ -272,14 +272,14 @@ document.getElementById("chat").style.display = "flex";
   }
   }
     function otherdialougesdown(){
-      console.log(k);
 document.getElementById("namechange").innerHTML = "YOU";
-document.getElementById("changing").innerHTML = otherdialouge[k-1];
 k--;
+console.log(k);
+document.getElementById("changing").innerHTML = otherdialouge[k];
 if (k < 0) {
     k = 0;
+  console.log(k);
     document.getElementById("changing").innerHTML = otherdialouge[k];
-    console.log(k);
 }
     }
 function checkBurg() {
