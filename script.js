@@ -69,6 +69,9 @@ document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 document.getElementById(z.id + "2").color = "#FFFFFF";
 }
+function textGone(z){
+document.getElementById(z.id + "2").style.display = "none";
+}
 function must(){
   document.getElementById("BGM").volume = 0.05;
   document.getElementById("no").play();
