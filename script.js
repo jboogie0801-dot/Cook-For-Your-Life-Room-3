@@ -22,7 +22,7 @@ var dialouges = [
 var otherdialouges = [
   "Wrong...",
   "Hmmm...",
-  "Maybe I've been looking at this the wrong way...",
+  "Maybe I've been going at this in the wrong direction...",
 ];
 var i = 0;
 var j = 65;
