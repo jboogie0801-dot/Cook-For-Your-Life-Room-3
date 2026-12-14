@@ -92,7 +92,7 @@ document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
   if (z.id == "ge") {
 document.getElementById(z.id + "2").style.display = "block";
-document.getElementById(z.id + "2").style.left = "67%";
+document.getElementById(z.id + "2").style.left = "66%";
 document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
     if (z.id == "m2") {
@@ -184,8 +184,8 @@ function dialougeup() {
     offdialouge();
   }
   console.log(k);
-  document.getElementById("changing").innerHTML = dialouges[k];
   k++;
+  document.getElementById("changing").innerHTML = dialouges[k];
   console.log(k);
 }
 function dialougedown() {
