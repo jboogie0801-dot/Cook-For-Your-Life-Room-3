@@ -64,7 +64,7 @@ document.getElementById("no").addEventListener("ended", () => {
   document.getElementById("BGM").volume = 0.5;
   });
 function textOver(z){
-
+document.getElementById(z.id).innerHTML = IdMatch[z.id];
 }
 function must(){
   document.getElementById("BGM").volume = 0.05;
