@@ -24,13 +24,13 @@ var dialouges = [
   "Maybe something in here could help me?"
 ];
 var IdMatch = {
-  m1: "<i>A brown oven mitt.</i>",
-  sp: "<i>A red sauce packet.</i>",
-  fr: "<i>A red fork.</i>",
-  yk: "<i>A yellow knife.</i>",
-  mt: "<i>A diagram of prime cow cuts.</i>",
-  ge: "<i>A green egg timer.</i>",
-  m2: "<i>A brown oven mitt.</i>",
+  m12: "<i>A brown oven mitt.</i>",
+  sp2: "<i>A red sauce packet.</i>",
+  fr2: "<i>A red fork.</i>",
+  yk2: "<i>A yellow knife.</i>",
+  mt2: "<i>A diagram of prime cow cuts.</i>",
+  ge2: "<i>A green egg timer.</i>",
+  m22: "<i>A brown oven mitt.</i>",
 };
 var otherdialouge = [
   "Wrong...",
@@ -64,7 +64,8 @@ document.getElementById("no").addEventListener("ended", () => {
   document.getElementById("BGM").volume = 0.5;
   });
 function textOver(z){
-document.getElementById(z.id).innerHTML = IdMatch[z.id];
+document.getElementById(z.id + "2").style.display = "flex";
+document.getElementById(z.id + "2").innerHTML = IdMatch[z.id + "2"];
 }
 function must(){
   document.getElementById("BGM").volume = 0.05;
