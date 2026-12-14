@@ -243,12 +243,13 @@ for (var x = 0; x < 7; x++) {
   if(burglist[x] == oldcorrectlist[x]){
     if(x == 6){
     matchesOld = true;
+      break;
      }
     }
    }
-    break;
   }
   else{ break; }
+  }
   if (matchesCorrect == true){
         for (var x = 1; x < 8; x++) {
     document.getElementById(x).src = "";
@@ -261,7 +262,6 @@ for (var x = 0; x < 7; x++) {
           window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
         }, 5000);
   }
-}
     if (matchesOld == true){
           for (var x = 1; x < 8; x++) {
     document.getElementById(x).src = "";
