@@ -235,6 +235,7 @@ for (var x = 0; x < 7; x++) {
   if(burglist[x] == correctlist[x]){
     if(x == 6){
     matchesCorrect = true;
+      break;
     }
 }
   else if(burglist[x] != correctlist[x]){
