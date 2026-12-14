@@ -23,7 +23,7 @@ var dialouges = [
   "Didn't even tell me how he likes his burger...",
   "Maybe something in here could help me?"
 ];
-var otherdialouges = [
+var otherdialouge = [
   "Wrong...",
   "Hmmm...",
   "Maybe I've been going at this in the wrong direction...",
@@ -126,6 +126,7 @@ function offdialouge() {
 }
 function dialougeup() {
   if (k > 7) {
+    document.getElementById("chat").removeAttribute("onclick", "dialougeup()");
     offdialouge();
   }
   console.log(k);
@@ -189,49 +190,57 @@ function buildBurg(i) {
   document.getElementById(i + 1).zIndex = i + 3;
   document.getElementById(i + 1).src = burgzImages[burglist[i]];
 }
+  function otherdialouges(){
+  if (k > 3) {
+    document.getElementById("chat").removeAttribute("onclick", "otherdialouges()");
+    offdialouge();
+  }
+document.getElementById("namechange").innerHTML = "YOU";
+document.getElementById("changing").innerHTML = otherdialouge[k];
+document.getElementById("chat").style.display = "flex";
+k++;
+}
 function checkBurg() {
-  for (var x = 0; x < 7; x++) {
-    console.log("burglist[x] = " + burglist[x]);
-    console.log("correctlist[x] = " + correctlist[x]);
-    if (burglist[x] == correctlist[x]) {
-      console.log("correct!");
-      if (x == 6) {
-        for (var x = 1; x < 8; x++) {
-          document.getElementById(x).src = "";
-        }
-        document.getElementById("realburg").src = "images/real.png";
+var matchesCorrect = false;
+var matchesOld = false;
+for (var x = 0; x < 7; x++) {
+  if(burglist[x] == correctllist[x]){
+    if(x == 6){
+    matchesCorrect = true;
+    }
+}
+  else if(burglist[x] != correctllist[x]){
+    for (var x = 0; x < 7; x++) {
+  if(burglist[x] == oldcorrectllist[x]){
+    if(x == 6){
+    matchesOld = true;
+     }
+    }
+   }
+    break;
+  }
+  else{ break; }
+  if (matchesCorrect == true){
+  document.getElementById("realburg").src = "images/real.png";
         document.getElementById("realburg").style.position = "absolute";
         document.getElementById("realburg").style.top = 39 + "%";
         document.getElementById("good").play();
         setTimeout(function () {
           window.location.href = "https://jordanisasimp.github.io/Cook-For-Your-Life-Room-4/";
         }, 5000);
-      } else if (burglist[x] == correctlist[x] && x < 7) {
-        continue;
-      }
-    }
-      else if (burglist[x] != correctlist[x]) {
-    for (var x = 0; x < 7; x++) {
-    if (burglist[x] == oldcorrectlist[x]) {
-      console.log("old correct!");
-    }
-      if (x == 6) {
-        for (var x = 1; x < 8; x++) {
-          document.getElementById(x).src = "";
-        }
+  }
+}
+    if (matchesOld == true){
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
     document.getElementById("realburg").style.top = 39 + "%";
     document.getElementById("realburg").zIndex = i + 3;
     document.getElementById("fort").volume = 0.4;
     document.getElementById("fort").play();
-        } else if (burglist[x] == oldcorrectlist[x] && x < 7) {
-        continue;
-      }
-    else {
-      for (var x = 1; x < 8; x++) {
-document.getElementById(x).src = "";
-}
+    k = 0;
+  otherdialouges()
+  }
+  else{
     document.getElementById("realburg").src = "images/nastypatty.png";
     document.getElementById("realburg").style.position = "absolute";
     document.getElementById("realburg").style.top = 39 + "%";
@@ -250,10 +259,5 @@ document.getElementById(x).src = "";
       i = 0;
       j = 65;
       document.getElementById("realburg").src = "";
-    }, 2000);
-      break;
-      }
-     }
-   }
-  }
+    }, 2000);}
 }
