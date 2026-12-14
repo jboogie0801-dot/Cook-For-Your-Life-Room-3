@@ -23,6 +23,15 @@ var dialouges = [
   "Didn't even tell me how he likes his burger...",
   "Maybe something in here could help me?"
 ];
+var IdMatch = {
+  m1: "<i>A brown oven mitt.</i>",
+  sp: "<i>A red sauce packet.</i>",
+  fr: "<i>A red fork.</i>",
+  yk: "<i>A yellow knife.</i>",
+  mt: "<i>A diagram of prime cow cuts.</i>",
+  ge: "<i>A green egg timer.</i>",
+  m2: "<i>A brown oven mitt.</i>",
+};
 var otherdialouge = [
   "Wrong...",
   "Hmmm...",
